@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "id": "VC4ZLHme2XQr",
+      "createdAt": "2025-11-03T11:43:34.777Z",
+      "updatedAt": "2025-11-03T11:43:34.777Z",
+      "price": 99.99,
+      "ownerId": "user123",
+      "name": "Test Product",
+      "isActive": true
+    }
+  ]
+}
